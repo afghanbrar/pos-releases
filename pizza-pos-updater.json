@@ -1,17 +1,17 @@
 {
   "app": "PizzaShopPOS",
-  "version": "v1.2.9",
-  "notes": "• Permanent Provisioning & Session Persistence: App restarts directly into PIN Login without repeated provisioning prompts.\n• Staff Salary & Advance Recovery: Full staff salary ledger, advances, and fines restored for all tenants.\n• Multi-Tenant Isolated Neon DB: Complete per-tenant PostgreSQL isolation with zero cross-tenant data bleed.\n• Live Cloud Sync: Automated orders, items, and inventory sync to high-speed Neon pools.",
-  "pub_date": "2026-11-22T08:25:24.296Z",
+  "version": "v1.3.1",
+  "notes": "• Multi-Branch Network Support: Manage multiple branches, assign terminals, and switch active branch in Settings or Sidebar.\n• Per-Branch Isolated Calculations: Cash Drawer sessions, Orders filter, Thermal/WhatsApp Receipts, and P&L Reports track each branch separately or consolidated.\n• Vendor Console Live Sync: Instantly unlock or sync paid features directly from Vendor Console.\n• Multi-Tenant Isolated Neon DB: Zero cross-tenant data bleed and offline-resilient order syncing.",
+  "pub_date": "2026-12-01T10:21:48.948Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUYTcyMlpYa3NKOXhZTDRRZmtqdnBWVUhBUjJCbDhzeVo3YWxDVytQcWxrc2s0MzFDalhvZXdnTHlZOXlobW1TdUZxTCtyVTBMcGhOZUtvSjVoTW85RXNsdDlLK2EyZ0FzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1MzM1OTAwCWZpbGU6UGl6emFTaG9wUE9TXzEuMi45X3g2NC1zZXR1cC5leGUKMkdudGh3QW8xS0k0TzRtNlBycDRyQ1dkbGZ6djNFZCtQM1ZiM01xcnVtQTlabzlGMHpPNGdweTRuU05jaWV6RW1obW1IcUtoWVY2OVpPYTJaL3NtQXc9PQo=",
-      "url": "https://raw.githubusercontent.com/afghanbrar/pos-releases/main/releases/v1.2.9/PizzaShopPOS_1.2.9_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUYTcyMlpYa3NKOXpVTE4ramJYRU9GMnY5bEZRUXlXSDc4b3hQWHF5MGd4eFhsY3JEeUJzZDV0NFhxaHFZMkpLY213TjJORk5OL3p0YlFLcXlQK0FnQ3MxVVZkZzJoMlFVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MTIwNDY3CWZpbGU6UGl6emFTaG9wUE9TXzEuMy4xX3g2NC1zZXR1cC5leGUKRHA3RVFBRHRaZ29aVjJZeVp0ZVJ6R1J6TUlHa3RqYk8vaUxkZFVDZEJuSjdHV1JhSFRMUHN3cmpZM2J3OTNwWU16U2JyaEd3aWs3L1haOVVla1RvQVE9PQo=",
+      "url": "https://raw.githubusercontent.com/afghanbrar/pos-releases/main/releases/v1.3.1/PizzaShopPOS_1.3.1_x64-setup.exe"
     }
   },
   "manual_signatures": {
-    "msi": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUYTcyMlpYa3NKOTNZRmtTMFZaSy9NU1E3RVU4a1dJOEcyTmVNSG9DSmJWREpVSlhmNWxYSUxEd25lRVZQdU5tV2dWQlltTytqUmRkbXBhYUh4Um13MHlxUHVkZ1RSOXcwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1MzM1OTI0CWZpbGU6UGl6emFTaG9wUE9TXzEuMi45X3g2NF9lbi1VUy5tc2kKMXhiOUlwcEd1K3BqTUtXWCs3WSthMDRrYkNwME1SeTJWK2FsczBoYWpPcEFWd0RCc2Nac1EwTzl5UEkzVFNRNDh6eHBuZ3IrVVRBV0VMc3BmVDZpQkE9PQo=",
-    "exe": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUYTcyMlpYa3NKOXhZTDRRZmtqdnBWVUhBUjJCbDhzeVo3YWxDVytQcWxrc2s0MzFDalhvZXdnTHlZOXlobW1TdUZxTCtyVTBMcGhOZUtvSjVoTW85RXNsdDlLK2EyZ0FzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1MzM1OTAwCWZpbGU6UGl6emFTaG9wUE9TXzEuMi45X3g2NC1zZXR1cC5leGUKMkdudGh3QW8xS0k0TzRtNlBycDRyQ1dkbGZ6djNFZCtQM1ZiM01xcnVtQTlabzlGMHpPNGdweTRuU05jaWV6RW1obW1IcUtoWVY2OVpPYTJaL3NtQXc9PQo=",
-    "zip": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUYTcyMlpYa3NKOTVPMjVPT0RwVkFkTGpsTU5yb0ZiNUh3Y1ZqQnZETTJMc05PcTF4MDVBQjBRVWV6aDVKTnZvYXl0VFJadGxDbkFhS2kyRzVPdExqWnVUclR3MDZJZWdvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1MzM1OTExCWZpbGU6UGl6emFTaG9wUE9TXzEuMi45X3g2NC1zZXR1cC5uc2lzLnppcAo1NFB2OXhMaUZPaGdhc3BtNVJObTNqYmMydlZwZGdGaXBnNWtEaHp0MUVLaERvRWpVdFBhandGMXVEUDdvSTJzeEhTVTdyeUdicUJKZVRxaW1lZzREZz09Cg=="
+    "msi": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUYTcyMlpYa3NKOTdIazVyVHRQaVVvUkpSbDZna1htOWU3RkRJaXJRRy9IbWszVjlHWFF5eHVLbU5CeE03UFBBMEhVb2diY0RWa0xxbmp3cE45MCtrTWFsT0dPSFNBa3dZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MTIwNTA4CWZpbGU6UGl6emFTaG9wUE9TXzEuMy4xX3g2NF9lbi1VUy5tc2kKZDhKaElQcUU1SFVPTXFLY3pFM3NlVTkzMFBJSHhwSGtHVDJjeTcvczRIWGI5M2hsVVpqZ2Q1dStEY29ZU3lmek1wL01waU5Mbk1UemFlQmRuaC9hQ1E9PQo=",
+    "exe": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUYTcyMlpYa3NKOXpVTE4ramJYRU9GMnY5bEZRUXlXSDc4b3hQWHF5MGd4eFhsY3JEeUJzZDV0NFhxaHFZMkpLY213TjJORk5OL3p0YlFLcXlQK0FnQ3MxVVZkZzJoMlFVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MTIwNDY3CWZpbGU6UGl6emFTaG9wUE9TXzEuMy4xX3g2NC1zZXR1cC5leGUKRHA3RVFBRHRaZ29aVjJZeVp0ZVJ6R1J6TUlHa3RqYk8vaUxkZFVDZEJuSjdHV1JhSFRMUHN3cmpZM2J3OTNwWU16U2JyaEd3aWs3L1haOVVla1RvQVE9PQo=",
+    "zip": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUYTcyMlpYa3NKOXo1cDVQTXNnaGQ2ZG92UXFXYkl6d2swR1ZUc3M2Tm9rdUs5S0kyR1Y1ZGZzVkNnVS91L0RaaTYxUkFLUWZVTmNpYTA0ZytzYXBIaUkxUW1qRDc1a0FrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MTIwNDkyCWZpbGU6UGl6emFTaG9wUE9TXzEuMy4xX3g2NC1zZXR1cC5uc2lzLnppcApybGdLWGwvMVhjb0U2b3djZlp0OElHL2hCeENCcUpZWTlmZDY2eFo5WXFIb3JzNjFySmhyVHFGcWRINzVaNURSdUNCTWx2V29BQnJOaVNKWityVFpEdz09Cg=="
   }
 }
