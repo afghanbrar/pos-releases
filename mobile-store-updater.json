@@ -1,17 +1,17 @@
 {
-    "version": "v1.4.2",
-    "pub_date": "2026-12-07T15:29:43.378Z",
+    "version": "v1.4.3",
+    "pub_date": "2026-12-09T07:32:48.582Z",
     "app": "AI-ProfitLogic",
     "manual_signatures": {
-        "zip": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUQS94RksrMXo3SEl3Q2NkS0t5cFl6WFNPSEFUbTBJTEc4NEFLWFN6ZXkwZng4YVZRYnJlQWw4TUZoRnpDWkEyWHBTeUdFYmhidGtvK3hjUXhMN2JvS3V0S1l5MktQMWd3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NjU3MzY4CWZpbGU6QUktUHJvZml0TG9naWNfMS40LjJfeDY0LXNldHVwLm5zaXMuemlwCmR2K3p3TUdHWU01SzBnS0RxcHh3QngxL2dUQ2V3S05ZRGxtRStvTFJqeGoxcWZidG0vRkd0aW9ubEQrbU1HWjNvYnBtellxMUV5V3Qwc1M3Mk9qMEJ3PT0K",
-        "exe": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUQS94RksrMXo3SENSbHBxcTVDR29IdWhpSmEvWW5rbWZaTEpaSWJMdlpqaFQzTWlNejFlZnphSE10TVlLNjQ1eENia1NHVURjUjA1ei9RWWFzenZzYlpQWndBOWU4UGdRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NjU3MzY4CWZpbGU6QUktUHJvZml0TG9naWNfMS40LjJfeDY0LXNldHVwLmV4ZQpRc3pNZ002bWpBcm9HR25ReFZGVERGeUZBNmpEVjFsVndGcGY4WjRhajdVZ2pha25XTlNQMGxoUW1lcnFXdHpPVlhaV3Y5MG5zNnYxOUlhUng3Y3NCdz09Cg==",
-        "msi": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUQS94RksrMXo3SEplajZMRDFSUnZHSEVFZjBEeGQ2WnQ1UXZTakJYR2gzNG9UaVR5b05GUitzMlVuYURYM244MnVyNThXMVhDS2pacHFsNFpjUU5BZ1FpVXhISWwvL1FRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NjU3MzY4CWZpbGU6QUktUHJvZml0TG9naWNfMS40LjJfeDY0X2VuLVVTLm1zaQowY3ZaKzkxb2IzOWtXL3M2N3gxVFg4RGdHc1VMRlVIbEs4b1BESE5YNitsTmRjNUsvZTJ3SmhkSXVncFlKcnM5c0EwZlpyREx1NGRLaWx6elhRcFpCUT09Cg=="
+        "zip": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUQS94RksrMXo3SEV0UUo3d2tpOGM0bHFsV3VOS21EQUo1bzZZeFlhOXo1bDN5UmZNZXpDanp2dzVrWGVaV281MUh3OW5zaW05bmowZ2N1ZkhzVVppVW9nZG93dnVZNEFzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2ODAxNTQ3CWZpbGU6QUktUHJvZml0TG9naWNfMS40LjNfeDY0LXNldHVwLm5zaXMuemlwCmd0bWNJbXB4SURzWGl6Tnk1TGZsR1FRYmJ1bUt0dVoyVjZoSU1VWFZ2MkM2SndnbThBOW43U3lwK2hZLzV5TmkwZGR6bFp3Zit3bzBUK3gvLzVSREN3PT0K",
+        "exe": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUQS94RksrMXo3SEhuWktwTnJRcFgrM0RTNTZPaTFBNytHa2ZoUUV3TkdFTkNOWXptWk5LNy9QUjdaaDBibk1vMmFMZVBXQzhtb0c0VWttUUJlZnRiemUxVWJYclh1Z3dnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2ODAxNTQ3CWZpbGU6QUktUHJvZml0TG9naWNfMS40LjNfeDY0LXNldHVwLmV4ZQp2Smk3clk0aUl2OER0TnZIemxvYTRHUGNVZDczMmJvbmtFT2hkYW9TVkduSEFCd1BTNVNNRXhOSE1JYkkyVnVlZFBUYVh1SDZuU1hPZVBnSXhsRHpBdz09Cg==",
+        "msi": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUQS94RksrMXo3SE5mSTU3NDNWczJFQ3A1ZUhaajV3VWdoN29ZZjR1d1BiSFdCNmRlZ3FxUDd5cEJHZnJJeklXL3lWcXFieXB5cW56NkFBQjNhd0dWQ2huR25JNnRCWGdZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2ODAxNTQ3CWZpbGU6QUktUHJvZml0TG9naWNfMS40LjNfeDY0X2VuLVVTLm1zaQpjeVIra3RtQy81cHdrK2lJUEFTa1JvOVpnOVovYlgrUHkxaXovM1pydzNVYWhNeDhFT2VJMHNuM25SaXEzMVVRbEhqdUp1RTlYZUowVUtqcS8yVlhDQT09Cg=="
     },
     "platforms": {
         "windows-x86_64": {
-            "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUQS94RksrMXo3SEl3Q2NkS0t5cFl6WFNPSEFUbTBJTEc4NEFLWFN6ZXkwZng4YVZRYnJlQWw4TUZoRnpDWkEyWHBTeUdFYmhidGtvK3hjUXhMN2JvS3V0S1l5MktQMWd3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NjU3MzY4CWZpbGU6QUktUHJvZml0TG9naWNfMS40LjJfeDY0LXNldHVwLm5zaXMuemlwCmR2K3p3TUdHWU01SzBnS0RxcHh3QngxL2dUQ2V3S05ZRGxtRStvTFJqeGoxcWZidG0vRkd0aW9ubEQrbU1HWjNvYnBtellxMUV5V3Qwc1M3Mk9qMEJ3PT0K",
-            "url": "https://raw.githubusercontent.com/afghanbrar/pos-releases/main/releases/mobile-store/v1.4.2/AI-ProfitLogic_1.4.2_x64-setup.nsis.zip"
+            "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUQS94RksrMXo3SEV0UUo3d2tpOGM0bHFsV3VOS21EQUo1bzZZeFlhOXo1bDN5UmZNZXpDanp2dzVrWGVaV281MUh3OW5zaW05bmowZ2N1ZkhzVVppVW9nZG93dnVZNEFzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2ODAxNTQ3CWZpbGU6QUktUHJvZml0TG9naWNfMS40LjNfeDY0LXNldHVwLm5zaXMuemlwCmd0bWNJbXB4SURzWGl6Tnk1TGZsR1FRYmJ1bUt0dVoyVjZoSU1VWFZ2MkM2SndnbThBOW43U3lwK2hZLzV5TmkwZGR6bFp3Zit3bzBUK3gvLzVSREN3PT0K",
+            "url": "https://raw.githubusercontent.com/afghanbrar/pos-releases/main/releases/mobile-store/v1.4.3/AI-ProfitLogic_1.4.3_x64-setup.nsis.zip"
         }
     },
-    "notes": "Version 1.4.2: Eliminate credit/khata & Profit Cash double-counting in dashboard analytics and payment accounts, fix Profit Cash vendor payment tracking, and add Opening/Closing Profit Cash Drawer input field in Cash Drawer."
+    "notes": "Version 1.4.3: Reconcile product funding source switches (Profit Cash <-> Shop Total Sale <-> Investor <-> Vendor Credit) on edit/update, prevent ProductForm state reset on background re-renders, and accurately return/deduct funds across Cash Drawer and Reports."
 }
