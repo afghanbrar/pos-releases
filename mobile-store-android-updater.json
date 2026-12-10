@@ -1,8 +1,8 @@
 {
-    "version": "1.4.3",
-    "pub_date": "2026-12-09T08:25:52.103227+00:00",
+    "version": "1.4.4",
+    "pub_date": "2026-12-10T11:40:19.383664+00:00",
     "app": "AI-ProfitLogic",
-    "url": "https://raw.githubusercontent.com/afghanbrar/pos-releases/main/releases/mobile-store/v1.4.3/mobile-store-dist-v1.4.3.zip",
-    "apk_url": "https://raw.githubusercontent.com/afghanbrar/pos-releases/main/releases/mobile-store/v1.4.3/AI-ProfitLogic_v1.4.3.apk",
-    "notes": "Version 1.4.3: Signed Android APK + self-hosted Capacitor OTA live updates (auto-check + Settings > Updates), Opening Profit Cash Drawer tracking, and inventory funding source reconciliation."
+    "url": "https://raw.githubusercontent.com/afghanbrar/pos-releases/main/releases/mobile-store/v1.4.4/mobile-store-dist-v1.4.4.zip",
+    "apk_url": "https://raw.githubusercontent.com/afghanbrar/pos-releases/main/releases/mobile-store/v1.4.4/AI-ProfitLogic_v1.4.4.apk",
+    "notes": "Version 1.4.4: Repeat/New Repair Job creation from existing cards, toggleable Repairs status and Customers Baqaya filters, and live OTA updates."
 }
