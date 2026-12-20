@@ -1,17 +1,17 @@
-{
-    "version":  "v1.4.7",
-    "pub_date":  "2026-12-20T09:40:55.624Z",
+﻿{
+    "version":  "v1.4.8",
+    "pub_date":  "2026-12-20T17:11:40.835Z",
     "app":  "AI-ProfitLogic",
     "manual_signatures":  {
-                              "zip":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUQS94RksrMXo3SFBQUCtyOWdETG1LaWpNV29wSWljVlB3Vi9DeGhER2NpMXUvUC9qNmI4b1dMREt2bUVTSFRRd2xxRk1rSTZFRDhlZDlodXF5emthbmpiaDJ0K3lJendRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NzU4OTQ0CWZpbGU6QUktUHJvZml0TG9naWNfMS40LjdfeDY0LXNldHVwLm5zaXMuemlwCktCY0duaWdWeVQyWG16T0FSV1pScks4b2pKU01FTXZQQjRmaEpYTUtoVzZJdFAxRmVaTmk3MFlIY21yVWlvbVVwQjM1aXM4TTVsQURLVysvbmdkRUNBPT0K",
-                              "exe":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUQS94RksrMXo3SEZzckFXWGcxSHJqMWtubTBNUlpWeEJqay9GMkxMcGcrVzRBcFNQYW15Z2hsVUl4SnlxcU15VUk3Zm1RMHJJa0hhT09FQldNTlVtSjZERWtWTlV2TWdrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NzU4OTQ0CWZpbGU6QUktUHJvZml0TG9naWNfMS40LjdfeDY0LXNldHVwLmV4ZQpxckQ5WTB5K2ZQYW5nS1dwUTMyRUFGNGwrb2NnazUweU1IejBEWkxBU0pZU0xkODBObkk0dmJaTHN4dFF6dzRGdE5ocU90ZHhlSDFaQS8xQmtIdkNBUT09Cg==",
-                              "msi":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUQS94RksrMXo3SEg5WmFOc2VhcDNleUlNaFQ3MjBVTGhTTzVhYlEySVBCSHp3WTZTS21JWnFoWmdoUmlDZ3NKYlRzYk5XZEw5US9PZHBxOTZmek1FQTFja1M4dVpqZkEwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NzU4OTQ0CWZpbGU6QUktUHJvZml0TG9naWNfMS40LjdfeDY0X2VuLVVTLm1zaQpBQlY5UFI2am9vTFJMN3FuOWZCTlNNNHJaQmpJaHFOcmNGSGhYTXJWTjBtcmUvVFZ3M2FhWWl5QWVNMHFPUkdqd1NpNW9Ic1diMXE2T2JWVDRYRldEUT09Cg=="
+                              "zip":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUQS94RksrMXo3SE9qTHdRRU95Uit6UytaMHIyWnhkRWRSTFMrS0JsZEVkdytEenc4M080eCt3bFh0NVg0SXJtNU1QWWNGNkIzaXRFNmc3NVlmMVJ2dk01VmxHMzA3WkFBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3Nzg2MjcxCWZpbGU6QUktUHJvZml0TG9naWNfMS40LjhfeDY0LXNldHVwLm5zaXMuemlwCkxBb2lIL0ZGaUVkMGR1cFovV0kveDl6bmEwVVJBS2RLU3ZwZjVCam9nTk9RM01DQXJkU1dOKzhrSGJieTBuZ1dJYkJWcW9VSE10UW42Ry9nWTEyNkFRPT0K",
+                              "exe":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUQS94RksrMXo3SEpLR1NTQ3NqT2VrbndCY2ZUWHlMaWFuMUp4bzIxajZrK3JpUGhlVGxORzUxbkxLUU5BUnF2dFJYTlc0dnRHeWJZbFNybi9nRGFTVTNvTTVuSFFHRHd3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3Nzg2MjcxCWZpbGU6QUktUHJvZml0TG9naWNfMS40LjhfeDY0LXNldHVwLmV4ZQpicDRRVjBuQ1E5VTZxSkNpTTVmKzBLYmxVbzk0eDFSeVVYNVFnd3c3RER1ZWNVUWs4YXpzMmIvcG51ejVxSlp0eUtCbm0vUkVhS0JBOVFuVm5sM05CQT09Cg==",
+                              "msi":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUQS94RksrMXo3SEF1ZEs1ZWRCUUJQcTJGS2V1cUVSbVNNWG1KQjZBYnplSnZNczNHeGxkdE9zZUJrT0tzVnlxekNwZUx0by9hcW43dDZKcHpRTUFqdzFpVU5JZ1k1c1FJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3Nzg2MjcxCWZpbGU6QUktUHJvZml0TG9naWNfMS40LjhfeDY0X2VuLVVTLm1zaQpIaUpvdnZBZllYRXI2dC9Ud0RTWU9qR0lPQ0JnanhFd2NDREFkU055RTY1RnBONFpVMmtUQzJIckdRcFFkcHlpRFo3cTQrR28rcTE1ek5jcG5hRzRDZz09Cg=="
                           },
     "platforms":  {
                       "windows-x86_64":  {
-                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUQS94RksrMXo3SFBQUCtyOWdETG1LaWpNV29wSWljVlB3Vi9DeGhER2NpMXUvUC9qNmI4b1dMREt2bUVTSFRRd2xxRk1rSTZFRDhlZDlodXF5emthbmpiaDJ0K3lJendRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NzU4OTQ0CWZpbGU6QUktUHJvZml0TG9naWNfMS40LjdfeDY0LXNldHVwLm5zaXMuemlwCktCY0duaWdWeVQyWG16T0FSV1pScks4b2pKU01FTXZQQjRmaEpYTUtoVzZJdFAxRmVaTmk3MFlIY21yVWlvbVVwQjM1aXM4TTVsQURLVysvbmdkRUNBPT0K",
-                                             "url":  "https://raw.githubusercontent.com/afghanbrar/pos-releases/main/releases/mobile-store/v1.4.7/AI-ProfitLogic_1.4.7_x64-setup.nsis.zip"
+                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUQS94RksrMXo3SE9qTHdRRU95Uit6UytaMHIyWnhkRWRSTFMrS0JsZEVkdytEenc4M080eCt3bFh0NVg0SXJtNU1QWWNGNkIzaXRFNmc3NVlmMVJ2dk01VmxHMzA3WkFBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3Nzg2MjcxCWZpbGU6QUktUHJvZml0TG9naWNfMS40LjhfeDY0LXNldHVwLm5zaXMuemlwCkxBb2lIL0ZGaUVkMGR1cFovV0kveDl6bmEwVVJBS2RLU3ZwZjVCam9nTk9RM01DQXJkU1dOKzhrSGJieTBuZ1dJYkJWcW9VSE10UW42Ry9nWTEyNkFRPT0K",
+                                             "url":  "https://raw.githubusercontent.com/afghanbrar/pos-releases/main/releases/mobile-store/v1.4.8/AI-ProfitLogic_1.4.8_x64-setup.nsis.zip"
                                          }
                   },
-    "notes":  "Version 1.4.7: Repair baqaya recovery added to Dashboard daily sales/profit \u0026 Reports, strict customer_id \u0026 unique order number (REP-XXXX) with optional walk-in customer on repair jobs, Cash Drawer Day Record Summary \u0026 History live diff/date search fixes, and atomic Inventory sync."
+    "notes":  "Version 1.4.8: Link repair baqaya recoveries in Sales History, live total customer baqaya \u0026 clickable customer links, fix Cash Drawer Day Summary queries, show 5-channel Opening-to-Counted/Expected diffs + midnight PKT auto-close in Drawer History, and harden offline IndexedDB/fetch recovery after sudden power loss."
 }
